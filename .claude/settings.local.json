@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//langGraphTests/**)",
+      "Read(//home/yuri/**)",
+      "Bash(find / -maxdepth 3 -type d -iname \"*langgraph*\")"
+    ]
+  }
+}
